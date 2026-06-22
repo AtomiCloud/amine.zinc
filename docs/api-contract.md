@@ -10,6 +10,8 @@
 
 ## Endpoints
 
+- `GET /swagger`
+- `GET /swagger/v1/swagger.json`
 - `GET /health`
 - `GET /api/v1/folders`
 - `POST /api/v1/notes`
